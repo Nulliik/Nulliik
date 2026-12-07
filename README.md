@@ -13,4 +13,4 @@ Projects listed here are my hobby projects that I am working on free time. Curre
 ### [2pchat](https://github.com/Nulliik/2pchat) — Decentralized Peer-to-Peer Messenger
 ### [SSD1306_library](https://github.com/MaxFlatline/SSD1306_library) — Embedded OLED Display Library with demo realization for STM32L0. Written to be fast portable to any MCU
 ### [STCardsBrowser](https://github.com/Nulliik/STCardsBrowser) — Full-Screen SillyTavern Character & Lorebook Extension
-
+### [Futaba VFD WIFI Clock](https://github.com/Nulliik/futaba-vfd-clock) - VFD WIFI based clock. Made with WeMos D1 Mini module and Futaba display.
